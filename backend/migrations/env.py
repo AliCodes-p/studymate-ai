@@ -20,7 +20,7 @@ if config.config_file_name is not None:
 # target_metadata = mymodel.Base.metadata
 from app.core.config import settings
 from app.db.base import Base
-from app.models.user import User
+import app.models  # noqa: F401 - ensure all ORM models are registered on Base.metadata
 
 target_metadata = Base.metadata
 
